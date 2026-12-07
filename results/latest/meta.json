@@ -1,1 +1,1 @@
-{"run_id":46368233305,"run_url":"https://github.com/maxwellsantoro/sha256-benchmark-atlas/actions/runs/46368233305","completed_at":"2026-11-30T06:50:26Z","blocks":12,"shards":"0-11 (ubuntu-24.04 x64 + ubuntu-24.04-arm)","reps":5,"cases":10000,"max_size_bytes":1048576}
+{"run_id":47765781087,"run_url":"https://github.com/maxwellsantoro/sha256-benchmark-atlas/actions/runs/47765781087","completed_at":"2026-12-07T06:50:33Z","blocks":12,"shards":"0-11 (ubuntu-24.04 x64 + ubuntu-24.04-arm)","reps":5,"cases":10000,"max_size_bytes":1048576}
